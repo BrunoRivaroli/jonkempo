@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Jokenpo - Pedra, Papel, Tesoura</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Jokenpo</h1>
+        <p>Você contra a máquina</p>
+      </div>
+
+      <div class="scoreboard">
+        <div class="score-card">
+          <div class="score-label">Seu placar</div>
+          <div class="score-value" id="playerScore">0</div>
+        </div>
+        <div class="score-card">
+          <div class="score-label">Máquina</div>
+          <div class="score-value" id="machineScore">0</div>
+        </div>
+      </div>
+
+      <div class="game-area">
+        <div class="choices">
+          <div class="choice-section">
+            <div class="choice-label">Você escolheu</div>
+            <div class="choice-display" id="playerChoice">—</div>
+          </div>
+          <div class="choice-section">
+            <div class="choice-label">Máquina escolheu</div>
+            <div class="choice-display" id="machineChoice">—</div>
+          </div>
+        </div>
+
+        <div class="result-section">
+          <p class="result-message" id="result">Faça sua escolha</p>
+        </div>
+      </div>
+
+      <div class="buttons-container">
+        <button onclick="playHuman('pedra')" class="choice-btn" id="rockBtn">
+          ✊ Pedra
+        </button>
+        <button onclick="playHuman('papel')" class="choice-btn" id="paperBtn">
+          ✋ Papel
+        </button>
+        <button
+          onclick="playHuman('tesoura')"
+          class="choice-btn"
+          id="scissorsBtn"
+        >
+          ✌️ Tesoura
+        </button>
+      </div>
+
+      <button onclick="newGame()" class="reset-btn" id="resetBtn">
+        Novo jogo
+      </button>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
